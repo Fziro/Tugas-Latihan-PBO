@@ -17,4 +17,5 @@ class KamarKos(
 fun main() {
     val kamarA1 = KamarKos("A-01", 1500000)
     kamarA1.tampilkanInfo() // Ini akan berjalan normal
+    //kamarA1.harga = 2000000
 }
